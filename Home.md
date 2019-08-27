@@ -27,7 +27,7 @@ Foursquare's location dataset is one of the most comprehensive available. Built 
 ### Example
 Taking Toronto for example, we can obtain the id's and categories of 10 restaurants city-wide from Toronto, Ontario using Foursquare's search API.
 
-We can then query each restaurant by id to obtain the rating, for further analysis.
+We can then query the venue details of each restaurant, by venue id, to obtain the rating for further analysis.
 
 ## References
 1. https://www.foodserviceandhospitality.com/top-10-food-trends-for-2019/  
