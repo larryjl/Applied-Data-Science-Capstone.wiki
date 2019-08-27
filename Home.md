@@ -13,7 +13,7 @@ This wiki serves as a project outline, for the Applied Data Science Capstone pro
 
 ## Introduction
 ### Background
-Vegetarian foods are among the top 10 restaurant trends of 2019<sup>[1],[2](#references)</sup>. Savvy restauranteurs, may want to capitalize on this trend by opening a vegetarian restaurants, but they may face fiercer competition in some cities than others.
+Vegetarian foods are among the top 10 restaurant trends of 2019<sup>[1](#references),[2](#references)</sup>. Savvy restauranteurs, may want to capitalize on this trend by opening a vegetarian restaurants, but they may face fiercer competition in some cities than others.
 ### Problem
 Which major Canadian city has the fewest restaurants in the city center per capita, and the fewest vegetarian / vegan focused restaurants per capita? Furthermore, how do vegetarian restaurants rate, according to Foursquare users, compared to other restaurants in each city.
 ### Audience
