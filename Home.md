@@ -13,9 +13,9 @@ This wiki serves as a project outline, for the IBM Applied Data Science Capstone
 
 ## Introduction
 ### Background
-Savvy restauranteurs, may want to capitalize on this trend by opening a vegetarian restaurants, but they may face fiercer competition in some cities than others.
+Food venues are one of the most numerous and most diverse businesses in any major City. Following economic recessions, competition among these small businesses is fierce. Information on where different types of food restaurants are aggregated in major Canadian cities may help business owners understand both who their competition is but also where local population demographics may favor certain restaurant types.
 ### Problem
-
+How do geographic areas within a city and between cities compare, with regard to concentrations of different categories of food businesses?
 ### Audience
 This project is aimed at restauranteurs, realtors, small business owners, or even consumers, who might benefit from more insight into the distribution of different types of food businesses between postal code locations and cities.
 
