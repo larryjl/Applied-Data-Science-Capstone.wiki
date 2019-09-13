@@ -9,7 +9,8 @@ This wiki serves as a project outline, for the IBM Applied Data Science Capstone
 2. [Data](#data)  
 2.1 [Foursquare Location Data](#foursquare-location-data)  
 2.2 [Example](#example)  
-3. [References](#references) 
+3. [Method](#method)
+4. [References](#references) 
 
 ## Introduction
 ### Background
@@ -35,7 +36,7 @@ H0M | 45.6986 | -73.5025 | Tim Hortons | 45.690808 | -73.496677 | Coffee Shop
 
 Note that the Foursquare geocoder can geocode using just the first three characters of the postal code (forward sortation area, or FSA). It can thus be used to obtain the coordinates of each FSA for further analysis.
 
-## Method Outline
+## Method
 After scraping the FSAs from Wikipedia, I will use them to iteratively query the Foursquare Search endpoint to return 50 venues of the umbrella category 'Food' within 1 km of each postal code. This will result in a dataset of a few thousand venues distributed throughout each city, to represent the characteristics of each postal code area and each city.
 
 I will also use Foursquare's categories hierarchy to further categorize each venue according to broader categories. (E.g. 'Sushi Restaurant' may also be categorized as 'Japanese Restaurant' and 'Asian Restaurant'.)
